@@ -63,4 +63,3 @@ A aplicação está modularizada conforme os requisitos:
 **Desenvolvido por:** Daniel Felipe Ferreira e Gabriel Moura  
 **Disciplina:** Desenvolvimento Web III  
 **Professor:** Vinicius Heltai
-```
